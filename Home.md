@@ -10,12 +10,12 @@ The components and steps needed to deploy these to AKS are
 * SQL Server on Linux
   *  Create deployment for SQL Server on Linux
   *  Deploy to AKS 
-*  ASP.net Core Web API 
-  *   Create ASP.net Core Web API 
+* ASP.net Core Web API 
+  *  Create ASP.net Core Web API 
   *  Create a docker image 
   *  Publish docker image to Docker Hub 
   *   Create deployment for Web API ◦ Deploy to AKS 
-*  Angular App
+* Angular App
   *  Create and Angular App
   *  Create a docker image 
   *  Publish docker image to Docker Hub
