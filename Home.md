@@ -14,7 +14,8 @@ The components and steps needed to deploy these to AKS are
   *  Create ASP.net Core Web API 
   *  Create a docker image 
   *  Publish docker image to Docker Hub 
-  *   Create deployment for Web API ◦ Deploy to AKS 
+  *  Create deployment for Web API
+  *  Deploy to AKS 
 * Angular App
   *  Create and Angular App
   *  Create a docker image 
